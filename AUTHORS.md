@@ -35,9 +35,10 @@ SSH-signed commits use the Ed25519 key with fingerprint:
 SHA256:i6Co9zp2xMgPGy8pYhXaXtNG4SP4uFBii+cI7e10M7U
 ```
 
-Once that public key is registered in [GitHub SSH keys](https://github.com/settings/keys),
-GitHub displays a green **Verified** badge on signed commits, cryptographically proving they
-were produced by the owner of the key. Locally you can check a signature with:
+That public key is registered in [GitHub SSH keys](https://github.com/settings/keys)
+(key ID `174469256`). GitHub displays a green **Verified** badge on signed commits,
+cryptographically proving they were produced by the owner of the key. Locally you can check
+a signature with:
 
 ```bash
 git log --show-signature -1
