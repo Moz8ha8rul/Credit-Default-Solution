@@ -234,4 +234,4 @@ without `DATABASE_URL`, it falls back to SQLite. Full step-by-step guide: **[DEP
 
 ---
 
-*Built by [Your Name](https://github.com/your-username). Replace with your name and links.*
+*Built by [Dip](https://github.com/Moz8ha8rul).*
