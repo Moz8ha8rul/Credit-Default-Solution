@@ -25,9 +25,9 @@ Educational project on a public **synthetic** dataset — not a lending decision
 
 ## Verifying authorship of the commits
 
-Commits in this repository are authored by `Dip <339086512+Moz8ha8rul@users.noreply.github.com>`,
-the GitHub-linked no-reply address for [@Moz8ha8rul](https://github.com/Moz8ha8rul), so they
-appear on the account's contribution graph.
+Commits in this repository are authored by `Dip <dipdip549@gmail.com>`, the verified email
+address linked to [@Moz8ha8rul](https://github.com/Moz8ha8rul), so they appear on the account's
+contribution graph.
 
 SSH-signed commits use the Ed25519 key with fingerprint:
 
